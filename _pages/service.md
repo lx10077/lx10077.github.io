@@ -8,8 +8,13 @@ site_section: service
 <article class="v3-article v3-service-page">
   <header class="v3-page-header">
     <h1>Service</h1>
-    <p>Professional service in reviewing and event organization.</p>
+    <p>Professional service in editorial work, reviewing, and event organization.</p>
   </header>
+
+  <section>
+    <h2>Editorial service</h2>
+    <p>Youth Editorial Board Member, <em>Statistical Learning and Data Science (SLADS)</em></p>
+  </section>
 
   <section>
     <h2>Area Chair</h2>
