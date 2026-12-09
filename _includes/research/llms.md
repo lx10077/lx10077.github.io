@@ -7,7 +7,7 @@ Large language models (LLMs) and other generative models are now used in many se
 As language models become widely used, it is increasingly difficult to distinguish their output from human-written text. Watermarking addresses this challenge by embedding a detectable statistical signal during generation. It involves both watermark embedding and detection, with an emphasis on robust detection, preserving text quality, and balancing detection power against other design considerations.
 
 - **textGrain: Entropy-Calibrated Watermarking for Language Model Text**<br>
-  **X. Li**, G. G. Wen, X. Chen, Q. Long, A. Jain, F. Joly, M. Lam, Q. Song, and W. J. Su. *Technical report accompanying the OpenAI blog*, 2026. Watermark adopted by OpenAI.
+  **X. Li**, G. G. Wen, X. Chen, Q. Long, J. Bai, A. Jain, F. Joly, M. Lam, V. Snyder-Graf, Q. Song, M. Zhu, and W. J. Su. *arXiv preprint*, 2026. Watermark adopted by OpenAI.
 - **A Statistical Framework of Watermarks for Large Language Models: Pivot, Detection Efficiency, and Optimal Rules**  
   **X. Li**, F. Ruan, H. Wang, Q. Long, and W. J. Su. *The Annals of Statistics*, 2025.
 - **Robust Detection of Watermarks in Large Language Models under Human Edits**  
