@@ -71,5 +71,19 @@
     url: https://yangwenhaosms.github.io/
   
 "Zhang":
+  - firstname: ["Lijun"]
+    url: https://ai.nju.edu.cn/zlj/
   - firstname: ["Zhihua"]
     url: https://www.math.pku.edu.cn/teachers/zhzhang/
+
+"Yu":
+  - firstname: ["Dingzhi"]
+    url: https://www.lamda.nju.edu.cn/yudz/
+
+"Luo":
+  - firstname: ["Luo"]
+    url: https://luoluo-sds.github.io/
+
+"Zou":
+  - firstname: ["Difan"]
+    url: https://difanzou.github.io/
